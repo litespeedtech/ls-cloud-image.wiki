@@ -87,14 +87,14 @@ This script will do the following:
 
 ``` bash
 curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh \
--o /opt/lauch.sh 
+-o /opt/launch.sh 
 ```
 ``` bash 
-chmod +x /opt/lauch.sh 
+chmod +x /opt/launch.sh 
 ```
 If you are ready to clean up all logs, SSH access and set up the initial cloud script, then run
 ``` bash
-/opt/lauch.sh
+/opt/launch.sh
 ```
 
 >Warning: This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
