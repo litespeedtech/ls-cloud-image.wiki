@@ -122,6 +122,10 @@ rm -f /etc/update-motd.d/50-landscape-sysinfo
 rm -f /etc/update-motd.d/51-cloudguest
 ```
 
+### Build 
+
+Start building your image by SnapShot, Image or Template which provided by cloud providers. 
+
 ### Test (Optional)
 
 There are many functions on the CyberPanel image. You can try some basic tests to make sure the important functions are working fine. For example:
@@ -176,5 +180,6 @@ python upgrade.py
 ```
 4. [Install Launch script](#install-launch-script)
 5. [Clean history log](#clean-history-log)
-6. [Test (Optional)](#test-optional)
+6. [Build Image](#Build) 
+7. [Test (Optional)](#test-optional)
 
