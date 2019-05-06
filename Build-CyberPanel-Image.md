@@ -10,9 +10,9 @@ Select a basic plan from the cloud platform.
 ### Install CyberPanel
 You can use a single command to install CyberPanel (with OpenLiteSpeed) easily. It is totally free and does not requires any kind of license.
 ``` bash
-sh <(curl https://cyberpanel.net/install.sh || wget -O - https://cyberpanel.net/install.sh)
+printf "%s\n" 1 1 | sh <(curl https://cyberpanel.net/install.sh || wget -O - https://cyberpanel.net/install.sh)
 ```
-When the prompt displays on the SSH console, please choose `CyberPanel`, `OpenLiteSpeed` installation and then accept the default values for the rest of the questions. 
+The `1 1` will auto answer the prompt to install `CyberPanel` and `OpenLiteSpeed`and then accept the default values for the rest of the questions. 
 
 This installation may take around 8-12 minutes to finish. 
 
