@@ -44,7 +44,7 @@ curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Ba
 -o /etc/profile.d/99-one-click.sh
 ```
 ``` bash
-chmod +x /etc/update-motd.d/99-one-click.sh
+chmod +x /etc/profile.d/99-one-click.sh
 ```
 ``` bash
 systemctl restart sshd
