@@ -87,7 +87,7 @@ If you are ready to clean up all logs, SSH access and set up the initial cloud s
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
 
 
-###Clean History Log
+### Clean History Log
 ``` bash
 history -c
 ```
