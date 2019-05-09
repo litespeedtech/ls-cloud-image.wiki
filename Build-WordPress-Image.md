@@ -123,14 +123,14 @@ There are many functions on the WordPress image. You can try some basic tests to
 ## Maintenance
 1. Launch the server from the snapshot/template/image
 2. Upgrade system packages,
-    * For Ubuntu: 
+* For Ubuntu: 
 ``` bash 
 apt-get update
 apt-get -y upgrade
 apt-get -y dist-upgrade
 apt-get autoremove -y
 ```
-    * For CentOS: 
+* For CentOS: 
 ``` bash 
 yum update -y
 ```
