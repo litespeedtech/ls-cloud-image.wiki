@@ -53,7 +53,7 @@ This script provides the system auto update function and domain setup assistant.
 * Clean up logs
 
 ### 4. Build Image
-By using the tools provided by vendors
+By using the build tools provided by vendors
 
 ### Test (Optional)
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
