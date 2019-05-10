@@ -34,10 +34,10 @@ This is just a basic SSH console welcome message template. The banner will do th
  
 * Display how to get SQL access
 
-### Install Upgrade Script
+#### Install Upgrade Script
 This script provides the system auto update function and domain setup assistant. 
 
-### Others
+#### Others
 
 * Regenerate SSL Certificate
  
@@ -50,6 +50,11 @@ This script provides the system auto update function and domain setup assistant.
 * Clean up SSH keys
 
 * Clean up logs
+
+### Clear History log
+``` bash
+history -c 
+```
 
 ### Test (Optional)
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
