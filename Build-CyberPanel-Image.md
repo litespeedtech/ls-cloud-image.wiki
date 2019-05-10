@@ -97,27 +97,12 @@ There are many functions on the CyberPanel image. You can try some basic tests t
 
 ## Maintenance
 1. Launch the server from the snapshot/template/image
-2. Upgrade system packages,
-* For Ubuntu: 
-``` bash 
-apt-get update
-apt-get -y upgrade
-apt-get -y dist-upgrade
-apt-get autoremove -y
-```
+2. run the maintain script 
 
-* For CentOS: 
 ``` bash 
-yum update -y
+bash <( curl -sk  https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/maintain.sh )
 ```
-3. Upgrade CyberPanel
-``` bash 
-cd
-rm -f upgrade.py
-wget http://cyberpanel.net/upgrade.py
-python upgrade.py
-```
-4. [Install Launch script](#install-launch-script)
-6. [Build Image](#4\.-Build) 
-7. [Test (Optional)](#test-optional)
+3. [Install Launch script](#install-launch-script)
+4. [Build Image](#4\.-Build) 
+5. [Test (Optional)](#test-optional)
 
