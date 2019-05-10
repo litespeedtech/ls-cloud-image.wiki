@@ -69,25 +69,14 @@ There are many functions on the WordPress image. You can try some basic tests to
 
 * Confirm page has a cache hit on it
 
-
 ## Maintenance
 1. Launch the server from the snapshot/template/image
-2. Upgrade system packages,
-* For Ubuntu: 
+2. Run the maintain script 
+
 ``` bash 
-apt-get update
-apt-get -y upgrade
-apt-get -y dist-upgrade
-apt-get autoremove -y
+bash <( curl -sk  https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/maintain.sh )
 ```
-* For CentOS: 
-``` bash 
-yum update -y
-```
-3. Upgrade WordPress and Plugins
-``` bash 
-bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/wordpress-upgrade.sh )
-```
+3. [Install Launch script](#install-launch-script)
 4. [Install Launch script](#install-launch-script)
 5. [Test (Optional)](#test-optional)
 
