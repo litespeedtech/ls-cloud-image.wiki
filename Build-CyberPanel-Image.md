@@ -2,12 +2,12 @@
 Follow this guide to build a CyberPanel + OpenLiteSpeed image/template/snapshot.
 
 ## Build Process
-### Launch a Server
+### 1. Launch a Server
 Choose the Long Term Support version for the base image, e.g. Ubuntu 18.04.
 
 Select a basic plan from the cloud platform.
 
-### Install CyberPanel
+### 2. Install CyberPanel
 You can use a single command to install CyberPanel (with OpenLiteSpeed) easily. It is totally free and does not requires any kind of license.
 ``` bash
 printf "%s\n" 1 1 | sh <(curl https://cyberpanel.net/install.sh || wget -O - https://cyberpanel.net/install.sh)
@@ -16,8 +16,17 @@ The `1 1` will auto answer the prompt to install `CyberPanel` and `OpenLiteSpeed
 
 This installation may take around 8-12 minutes to finish. 
 
-### Set up Welcome Banner 
-This is just a basic SSH console welcome message template. Update the content if you need to. This banner will do the following: 
+### 3. Install Launch script
+
+``` bash
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/claunch.sh ) 
+```
+
+> This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
+
+Launch script will do following:
+#### a. Set up Welcome Banner 
+This is just a basic SSH console welcome message template. The banner will do the following: 
 
 * Check the public IP address
 
@@ -29,28 +38,6 @@ This is just a basic SSH console welcome message template. Update the content if
 
 * Check if the CyberPanel version is up to date. 
 
-For Ubuntu/Debian: 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Banner/cyberpanel \
--o /etc/update-motd.d/99-one-click
-```
-``` bash
-chmod +x /etc/update-motd.d/99-one-click
-```
-
-For CentOS: 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Banner/cyberpanel \
--o /etc/profile.d/99-one-click.sh
-```
-``` bash
-chmod +x /etc/profile.d/99-one-click.sh
-```
-``` bash
-systemctl restart sshd
-```
-
->Tip: Please verify the `MYIP` method captures the right IP for you
 
 ### Install Upgrade Script
 This script provides the system autoupdate function. 
@@ -61,9 +48,9 @@ curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Se
 ``` bash
 chmod +x /opt/domainsetup.sh
 ```
+#### b. Install Upgrade Script
 
-### Install Launch script
-This script will do the following: 
+#### c. Others
 
 * Regenerate SSL Certificate
  
@@ -84,26 +71,6 @@ This script will do the following:
 * Clean up SSH keys
 
 * Clean up logs
-
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh \
--o /opt/launch.sh 
-```
-``` bash 
-chmod +x /opt/launch.sh 
-```
-If you are ready to clean up all logs, SSH access and set up the initial cloud script, then run
-``` bash
-/opt/launch.sh
-```
-
->Warning: This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
-
-
-### Clean History Log
-``` bash
-history -c
-```
 
 ### Remove Data (Optional)
 Remove CyberPanel dummy data:
