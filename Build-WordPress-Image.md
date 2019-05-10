@@ -56,6 +56,8 @@ This script provides the system auto update function and domain setup assistant.
 ``` bash
 history -c 
 ```
+### Build Image
+By using the tools provided by vendors
 
 ### Test (Optional)
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
