@@ -19,7 +19,7 @@ This installation may take around 7~10 minutes to finish.
 ### Install Launch script
 
 ``` bash
-bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh ) 
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/claunch.sh ) 
 ```
 
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
@@ -50,23 +50,6 @@ This script provides the system auto update function and domain setup assistant.
 * Clean up SSH keys
 
 * Clean up logs
-
-### Clean History Log
-``` bash
-history -c
-```
-
-### Remove Data (Optional)
-
-To make the banner cleaner, you can remove some existing messages from it:
-
-For Ubuntu/Debian: 
-``` bash
-rm -f /etc/update-motd.d/00-header
-rm -f /etc/update-motd.d/10-help-text
-rm -f /etc/update-motd.d/50-landscape-sysinfo
-rm -f /etc/update-motd.d/51-cloudguest
-```
 
 ### Test (Optional)
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
