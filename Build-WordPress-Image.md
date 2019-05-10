@@ -2,12 +2,12 @@
 Follow this guide to build an OpenLiteSpeed WordPress image/template/snapshot.
 
 ## Build Process
-### Launch a Server
+### 1. Launch a Server
 Choose the Long Term Support version for the base image, e.g. Ubuntu 18.04.
 
 Select a basic plan from the cloud platform.
 
-### Install OLS + WordPress
+### 2. Install OLS + WordPress
 You can use a single command to install WordPress easily. It is totally free and does not require any kind of license.
 ``` bash
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/wpimgsetup.sh )
@@ -16,7 +16,7 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 This installation may take around 7~10 minutes to finish. 
 
 
-### Install Launch script
+### 3. Install Launch script
 
 ``` bash
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/claunch.sh ) 
@@ -26,7 +26,7 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 This script will do the following: 
 
 Launch script will do following:
-#### 1. Set up Welcome Banner 
+#### a. Set up Welcome Banner 
 This is just a basic SSH console welcome message template. The banner will do the following: 
 
 * Check the public IP address
@@ -35,10 +35,10 @@ This is just a basic SSH console welcome message template. The banner will do th
  
 * Display how to get SQL access
 
-#### 2. Install Upgrade Script
+#### b. Install Upgrade Script
 This script provides the system auto update function and domain setup assistant. 
 
-#### 3. Others
+#### c. Others
 
 * Regenerate SSL Certificate
  
@@ -52,11 +52,11 @@ This script provides the system auto update function and domain setup assistant.
 
 * Clean up logs
 
-### Clear History log
+### 4. Clear History log
 ``` bash
 history -c 
 ```
-### Build Image
+### 5. Build Image
 By using the tools provided by vendors
 
 ### Test (Optional)
