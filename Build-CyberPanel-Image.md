@@ -36,16 +36,6 @@ This is just a basic SSH console welcome message template. The banner will do th
 
 * Check if the CyberPanel version is up to date. 
 
-
-### Install Upgrade Script
-This script provides the system autoupdate function. 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/domainsetup.sh \
--o /opt/domainsetup.sh
-```
-``` bash
-chmod +x /opt/domainsetup.sh
-```
 #### b. Install Upgrade Script
 
 #### c. Others
