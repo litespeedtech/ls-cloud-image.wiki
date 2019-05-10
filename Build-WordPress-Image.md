@@ -52,11 +52,7 @@ This script provides the system auto update function and domain setup assistant.
 
 * Clean up logs
 
-### 4. Clear History log
-``` bash
-history -c 
-```
-### 5. Build Image
+### 4. Build Image
 By using the tools provided by vendors
 
 ### Test (Optional)
@@ -94,6 +90,5 @@ yum update -y
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/wordpress-upgrade.sh )
 ```
 4. [Install Launch script](#install-launch-script)
-5. [Clean history log](#clean-history-log)
-6. [Test (Optional)](#test-optional)
+5. [Test (Optional)](#test-optional)
 
