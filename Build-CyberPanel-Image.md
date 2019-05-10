@@ -12,8 +12,6 @@ You can use a single command to install CyberPanel (with OpenLiteSpeed) easily. 
 ``` bash
 printf "%s\n" 1 1 | sh <(curl https://cyberpanel.net/install.sh || wget -O - https://cyberpanel.net/install.sh)
 ```
-The `1 1` will auto answer the prompt to install `CyberPanel` and `OpenLiteSpeed`and then accept the default values for the rest of the questions. 
-
 This installation may take around 8-12 minutes to finish. 
 
 ### 3. Install Launch script
@@ -72,22 +70,6 @@ chmod +x /opt/domainsetup.sh
 
 * Clean up logs
 
-### Remove Data (Optional)
-Remove CyberPanel dummy data:
-``` bash
-rm -f /home/cyberpanel.sh
-rm -rf /home/install*
-rm -rf /usr/local/CyberCP/.idea/
-rm -f /etc/profile.d/cyberpanel.sh
-```
-
-To make the banner cleaner, you can remove some existing messages from it:
-``` bash
-rm -f /etc/update-motd.d/00-header
-rm -f /etc/update-motd.d/10-help-text
-rm -f /etc/update-motd.d/50-landscape-sysinfo
-rm -f /etc/update-motd.d/51-cloudguest
-```
 
 ### Build 
 
