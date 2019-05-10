@@ -23,7 +23,6 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 ```
 
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
-This script will do the following: 
 
 Launch script will do following:
 #### a. Set up Welcome Banner 
