@@ -10,7 +10,7 @@ Select a basic plan from the cloud platform.
 ### 2. Install CyberPanel
 You can use a single command to install CyberPanel (with OpenLiteSpeed) easily. It is totally free and does not requires any kind of license.
 ``` bash
-bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/cpimgsetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/cybersetup.sh )
 ```
 This installation may take around 8-12 minutes to finish. 
 
