@@ -61,7 +61,7 @@ This is just a basic SSH console welcome message template. The banner will do th
 * Clean up logs
 
 
-### Build 
+### 4. Build 
 
 Start building your image by SnapShot, Image or Template which provided by cloud providers. 
 
