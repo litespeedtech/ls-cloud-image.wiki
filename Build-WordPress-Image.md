@@ -25,7 +25,8 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
 This script will do the following: 
 
-#### Set up Welcome Banner 
+Launch script will do following:
+#### 1. Set up Welcome Banner 
 This is just a basic SSH console welcome message template. The banner will do the following: 
 
 * Check the public IP address
@@ -34,10 +35,10 @@ This is just a basic SSH console welcome message template. The banner will do th
  
 * Display how to get SQL access
 
-#### Install Upgrade Script
+#### 2. Install Upgrade Script
 This script provides the system auto update function and domain setup assistant. 
 
-#### Others
+#### 3. Others
 
 * Regenerate SSL Certificate
  
