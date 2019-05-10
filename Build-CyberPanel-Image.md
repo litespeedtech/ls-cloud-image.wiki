@@ -118,7 +118,6 @@ wget http://cyberpanel.net/upgrade.py
 python upgrade.py
 ```
 4. [Install Launch script](#install-launch-script)
-5. [Clean history log](#clean-history-log)
 6. [Build Image](#Build) 
 7. [Test (Optional)](#test-optional)
 
