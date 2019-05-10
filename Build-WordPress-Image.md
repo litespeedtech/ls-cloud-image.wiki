@@ -15,50 +15,29 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 
 This installation may take around 7~10 minutes to finish. 
 
-### Set up Welcome Banner 
-This is just a basic SSH console welcome message template. Update the content if you need to. This banner will do the following: 
+
+### Install Launch script
+
+``` bash
+bash <( https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh ) 
+```
+
+> This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
+This script will do the following: 
+
+#### Set up Welcome Banner 
+This is just a basic SSH console welcome message template. The banner will do the following: 
 
 * Check the public IP address
 
-* Display how to get panel login access
+* Display how to get Wordpress login access
  
 * Display how to get SQL access
 
-For Ubuntu/Debian: 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Banner/wordpress \
--o /etc/update-motd.d/99-one-click
-```
-``` bash
-chmod +x /etc/update-motd.d/99-one-click
-```
-
-For CentOS: 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Banner/wordpress \
--o /etc/profile.d/99-one-click.sh
-```
-``` bash
-chmod +x /etc/update-motd.d/99-one-click.sh
-```
-``` bash
-systemctl restart sshd
-```
-
-> Please verify the `MYIP` method captures the right IP for you
-
 ### Install Upgrade Script
-This script provides the system autoupdate function. 
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/domainsetup.sh \
--o /opt/domainsetup.sh
-```
-``` bash
-chmod +x /opt/domainsetup.sh
-```
+This script provides the system auto update function and domain setup assistant. 
 
-### Install Launch script
-This script will do the following: 
+### Others
 
 * Regenerate SSL Certificate
  
@@ -71,21 +50,6 @@ This script will do the following:
 * Clean up SSH keys
 
 * Clean up logs
-
-``` bash
-curl -s https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh \
--o /opt/launch.sh 
-```
-``` bash 
-chmod +x /opt/launch.sh 
-```
-If you are ready to clean up all logs, SSH access and set up the initial cloud script, then run
-``` bash
-/opt/launch.sh
-```
-
-> This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
-
 
 ### Clean History Log
 ``` bash
