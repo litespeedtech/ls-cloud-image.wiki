@@ -19,7 +19,7 @@ This installation may take around 7~10 minutes to finish.
 ### Install Launch script
 
 ``` bash
-bash <( https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh ) 
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/launch.sh ) 
 ```
 
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
