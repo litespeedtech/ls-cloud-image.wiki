@@ -63,9 +63,9 @@ This is just a basic SSH console welcome message template. The banner will do th
 
 ### 4. Build 
 
-Start building your image by SnapShot, Image or Template which provided by cloud providers. 
+Start building your image by SnapShot, Image or Template, which are provided by cloud providers, and that's it. You can now launch any type of servers from the snapshot you just built.
 
-### Test (Optional)
+## Test (Optional)
 
 There are many functions on the CyberPanel image. You can try some basic tests to make sure the important functions are working fine. For example:
 
