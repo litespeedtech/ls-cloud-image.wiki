@@ -52,9 +52,9 @@ This script provides the system auto update function and domain setup assistant.
 * Clean up logs
 
 ### 4. Build Image
-Start building your image by SnapShot, Image or Template which provided by cloud providers.
+Start building your image by SnapShot, Image or Template, which are provided by cloud providers, and that's it. You can now launch any type of servers from the snapshot you just built.
 
-### Test (Optional)
+## Test (Optional)
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
 
 * Build an image via the cloud platform's build function
