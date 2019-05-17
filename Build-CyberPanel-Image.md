@@ -67,6 +67,12 @@ Start building your image by SnapShot, Image or Template, which are provided by 
 
 ## Test (Optional)
 
+Validate script from DigitalOcean which can do some basic check if any log left in the system. 
+
+``` bash
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/marketplace_validation/img_check.sh )
+```
+
 There are many functions on the CyberPanel image. You can try some basic tests to make sure the important functions are working fine. For example:
 
 * Build an image via the cloud platform's build function
