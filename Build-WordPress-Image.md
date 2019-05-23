@@ -83,7 +83,6 @@ There are many functions on the WordPress image. You can try some basic tests to
 ``` bash 
 bash <( curl -sk  https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/maintain.sh )
 ```
-3. [Install Launch script](#install-launch-script)
-4. [Install Launch script](#install-launch-script)
-5. [Test (Optional)](#test-optional)
+3. [Install Launch script](#3-install-launch-script)
+4. [Test (Optional)](#test-optional)
 
