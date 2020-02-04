@@ -13,7 +13,7 @@ You can use a single command to install OpenLiteSpeed and django easily. It is t
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/djangosetup.sh )
 ```
 
-This installation may take around 7~10 minutes to finish. 
+This installation may take around 5 minutes to finish. 
 
 
 ### 3. Install Launch script
