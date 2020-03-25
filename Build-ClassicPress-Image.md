@@ -10,7 +10,7 @@ Select a basic plan from the cloud platform.
 ### 2. Install OLS + WordPress
 You can use a single command to install WordPress easily. It is totally free and does not require any kind of license.
 ``` bash
-bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/classicsetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/classicpsetup.sh )
 ```
 
 This installation may take around 7~10 minutes to finish. 
