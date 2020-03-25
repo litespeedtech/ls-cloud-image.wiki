@@ -8,7 +8,7 @@ Choose the Long Term Support version for the base image, e.g. Ubuntu 18.04.
 Select a basic plan from the cloud platform.
 
 ### 2. Install OLS + ClassicPress
-You can use a single command to install WordPress easily. It is totally free and does not require any kind of license.
+You can use a single command to install ClassicPress easily. It is totally free and does not require any kind of license.
 ``` bash
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/classicpsetup.sh )
 ```
