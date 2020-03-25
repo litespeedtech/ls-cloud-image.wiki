@@ -62,7 +62,7 @@ Validate script from DigitalOcean which can do some basic check if any log left 
 bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/img_check.sh )
 ```
 
-There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
+There are many functions on the ClassicPress image. You can try some basic tests to make sure the important functions are working fine. For example:
 
 * Build an image via the cloud platform's build function
 
