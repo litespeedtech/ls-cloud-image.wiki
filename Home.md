@@ -4,4 +4,4 @@
 * [Build CyberPanel Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-CyberPanel-Image)
 * [Build Django Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Django-Image)
 * [Build NodeJS Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-NodeJS-Image)
-* [Build Rails Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Rails-Image) (Beta)
+* [Build Rails Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Rails-Image)
