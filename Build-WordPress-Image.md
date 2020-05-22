@@ -62,6 +62,10 @@ Validate script from DigitalOcean which can do some basic check if any log left 
 bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/img_check.sh )
 ```
 
+``` bash
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/cleanup.sh )
+```
+
 There are many functions on the WordPress image. You can try some basic tests to make sure the important functions are working fine. For example:
 
 * Build an image via the cloud platform's build function
@@ -76,13 +80,4 @@ There are many functions on the WordPress image. You can try some basic tests to
 
 * Confirm page has a cache hit on it
 
-## Maintenance
-1. Launch the server from the snapshot/template/image
-2. Run the maintain script 
-
-``` bash 
-bash <( curl -sk  https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Maintain/maintain.sh )
-```
-3. [Install Launch script](#3-install-launch-script)
-4. [Test (Optional)](#test-optional)
 
