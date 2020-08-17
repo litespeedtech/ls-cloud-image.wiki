@@ -3,7 +3,7 @@ Follow this guide to build an OpenLiteSpeed ClassicPress image/template/snapshot
 
 ## Build Process
 ### 1. Launch a Server
-Choose the Long Term Support version for the base image, e.g. Ubuntu 18.04.
+Choose the Long Term Support version for the base image, e.g. Ubuntu 20.04.
 
 Select a basic plan from the cloud platform.
 
