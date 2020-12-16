@@ -80,4 +80,6 @@ There are many functions on the WordPress image. You can try some basic tests to
 
 * Confirm page has a cache hit on it
 
-
+### Server Requirement Suggestions
+* At least 700 MB of RAM
+* At least 7GB of Disk space
