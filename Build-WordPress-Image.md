@@ -7,6 +7,10 @@ Choose the Long Term Support version for the base image, e.g. Ubuntu 20.04.
 
 Select a basic plan from the cloud platform.
 
+#### Server Requirement Suggestions
+* At least 700 MB of RAM
+* At least 7GB of Disk space
+
 ### 2. Install OLS + WordPress
 You can use a single command to install WordPress easily. It is totally free and does not require any kind of license.
 ``` bash
@@ -79,7 +83,3 @@ There are many functions on the WordPress image. You can try some basic tests to
 * SSH into server, you should now be able to install the wordpress from browser
 
 * Confirm page has a cache hit on it
-
-### Server Requirement Suggestions
-* At least 700 MB of RAM
-* At least 7GB of Disk space
