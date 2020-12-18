@@ -28,18 +28,18 @@ bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/
 
 > This step may clean up all SSH access methods, which means once you exit the server, you will not be able to SSH back
 
-Launch script will do following:
+Launch script will do the following:
 #### a. Set up Welcome Banner 
 This is just a basic SSH console welcome message template. The banner will do the following: 
 
 * Check the public IP address
 
-* Display how to get Wordpress login access
+* Display how to get WordPress login access
  
 * Display how to get SQL access
 
 #### b. Install Upgrade Script
-This script provides the system auto update function and domain setup assistant. 
+This script provides the system auto-update function and domain setup assistant. 
 
 #### c. Others
 
@@ -74,12 +74,21 @@ There are many functions on the WordPress image. You can try some basic tests to
 
 * Build an image via the cloud platform's build function
 
-* Launch a new server with same image you just built 
+* Launch a new server with the same image you just built 
 
 * Check if both the `.db_password` and `.litespeed_password` files generated on root or the `/home/ubuntu` folder correctly
 
 * Visit the IP on the Browser, and you should see a LiteSpeed Landing Page
 
-* SSH into server, you should now be able to install the wordpress from browser
+* SSH into the server, you should now be able to install the WordPress from browser
 
 * Confirm page has a cache hit on it
+
+## FAQ
+### What if I want to use it directly?
+Run the following commands one by one to setup whole services and use them directly after the server reboot.
+``` bash
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/wpimgsetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/per-instance.sh )
+reboot
+```
