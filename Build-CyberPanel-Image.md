@@ -70,7 +70,11 @@ Start building your image by SnapShot, Image or Template, which are provided by 
 Validate script from DigitalOcean which can do some basic check if any log left in the system. 
 
 ``` bash
-bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/img_check.sh )
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/99-img-check.sh )
+```
+
+``` bash
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/90-cleanup.sh )
 ```
 
 There are many functions on the CyberPanel image. You can try some basic tests to make sure the important functions are working fine. For example:
