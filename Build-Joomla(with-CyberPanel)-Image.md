@@ -1,4 +1,4 @@
-# Build Joomla Image
+# Build CyberJoomla Image
 Follow this guide to build a Joomla + CyberPanel image/template/snapshot.
 Basically, it's similar to CyberPanel, but the welcome banner will display the Joomla CLI command.
 
