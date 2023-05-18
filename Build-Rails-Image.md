@@ -50,3 +50,12 @@ This script provides the system auto update function and domain setup assistant.
 ### 4. Build Image
 Start building your image by SnapShot, Image or Template, which are provided by cloud providers, and that's it. You can now launch any type of servers from the snapshot you just built.
 
+
+## FAQ
+### What if I want to use it directly?
+Run the following commands one by one to setup whole services and use them directly after the server reboot.
+``` bash
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/railssetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/per-instance.sh )
+reboot
+```
