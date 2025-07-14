@@ -59,7 +59,11 @@ Start building your image by SnapShot, Image or Template, which are provided by 
 Validate script from DigitalOcean which can do some basic check if any log left in the system. 
 
 ``` bash
-bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/img_check.sh )
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/99-img-check.sh )
+```
+
+``` bash
+bash <(curl -sk https://raw.githubusercontent.com/digitalocean/marketplace-partners/master/scripts/90-cleanup.sh )
 ```
 
 There are many functions on the ClassicPress image. You can try some basic tests to make sure the important functions are working fine. For example:
@@ -75,3 +79,14 @@ There are many functions on the ClassicPress image. You can try some basic tests
 * SSH into server, you should now be able to install the classicpress from browser
 
 * Confirm page has a cache hit on it
+
+
+## FAQ
+### What if I want to use it directly?
+Run the following commands one by one to setup whole services and use them directly after the server reboot.
+``` bash
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/classicpsetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/per-instance.sh )
+reboot
+```
+
