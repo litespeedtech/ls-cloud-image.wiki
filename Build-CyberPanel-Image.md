@@ -3,7 +3,7 @@ Follow this guide to build a CyberPanel + OpenLiteSpeed image/template/snapshot.
 
 ## Build Process
 ### 1. Launch a Server
-Choose the Long Term Support version for the base image, e.g. Ubuntu 20.04.
+Choose the Long Term Support version for the base image, e.g. Ubuntu 24.04.
 
 Select a basic plan from the cloud platform.
 
@@ -105,3 +105,12 @@ There are many functions on the CyberPanel image. You can try some basic tests t
 
 * Try to switch OpenLiteSpeed to LiteSpeed Web Server
 
+
+## FAQ
+### What if I want to use it directly?
+Run the following commands one by one to setup whole services and use them directly after the server reboot.
+``` bash
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/cybersetup.sh )
+bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/per-instance.sh )
+rm -rf /tmp/lshttpd
+```
