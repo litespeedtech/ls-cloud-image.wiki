@@ -3,7 +3,7 @@ Follow this guide to build an OpenLiteSpeed Django image/template/snapshot with 
 
 ## Build Process
 ### 1. Launch a Server
-Choose the Long Term Support version for the base image, e.g. Ubuntu 22.04.
+Choose the Long Term Support version for the base image, e.g. Ubuntu 24.04.
 
 Select a basic plan from the cloud platform.
 
@@ -57,5 +57,5 @@ Run the following commands one by one to setup whole services and use them direc
 ``` bash
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Setup/djangosetup.sh )
 bash <( curl -sk https://raw.githubusercontent.com/litespeedtech/ls-cloud-image/master/Cloud-init/per-instance.sh )
-reboot
+rm -rf /tmp/lshttpd
 ```
