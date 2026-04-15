@@ -1,7 +1,6 @@
 
 * [Build WordPress Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-WordPress-Image)
 * [Build CyberPanel Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-CyberPanel-Image)
-* [Build Joomla(with CyberPanel) Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Joomla(with-CyberPanel)-Image)
 * [Build Joomla Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Joomla-Image)
 * [Build Drupal Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Drupal-Image)
 * [Build Django Image](https://github.com/litespeedtech/ls-cloud-image/wiki/Build-Django-Image)
